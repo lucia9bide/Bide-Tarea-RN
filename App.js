@@ -19,8 +19,7 @@ export default function App() {
       id: Date.now().toString(),
       text: taskText,
     };
-    //date es para sacar la fecha y hora actual cosa de que las tareas se ordenen con el tiempo que el usuario la ingresó
-    //siendo la mas vieja la primera en mostrarse en el array y las recientes van a ir agregandose debajo de esta
+    //date es para generar un numero cosa de que las tareas se ordenen de la mas vieja a la mas nueva
     setTasks([...tasks, newTask]); //se crea un nuevo array con las tareas existentes y agrega la nueva tarea al array
     setTaskText("");
     setModalVisible(false);
